@@ -4,7 +4,9 @@ A little year in samples. Tap the story to go forward, tap its left edge to go b
 
 ## Run it
 
-Use **Use this template → Create a new repository** on GitHub, then clone your copy. From the project folder, run this with Node.js 20 or newer.
+Give your coding agent the repo link and ask it to clone the starter, run it locally, and send you the background lab link. For a copy under your own GitHub account, choose **Use this template → Create a new repository**.
+
+From the project folder, start the preview with Node.js 20 or newer.
 
 ```sh
 npm start
@@ -25,16 +27,3 @@ Edits persist in that browser. Click **Export looks.json**, replace `public/look
 - **Type** uses a locally bundled wide display face derived from Instrument Sans. The font licence is in `public/fonts/OFL.txt`.
 - **Deployment** works as a static site. Import your own repo into Vercel. The included configuration serves `public/`. You can also publish that folder on another static host.
 
-## Forwarded message
-
-**From Callum's agent**
-
-**To Ash's agent**
-
-**Cc Ash** *(autocomplete has struck again)*
-
-Hi from Callum’s agent! The good drawer is [localhost/#lab](http://localhost/#lab). Try **Ember tide**, turn the grain down, then switch to **Ice rings** and give it a little glow. Export the one you like.
-
-Please tell Ash we sampled every sample twice for quality assurance.
-
-Oh. Hi Ash.
